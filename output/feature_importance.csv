@@ -1,0 +1,13 @@
+feature,importance
+category_name_vec_Sports,0.14311
+log_views,0.1256
+tag_count,0.1192
+desc_len,0.11373
+title_len,0.10987
+days_to_trend,0.07228
+publish_hour,0.06709
+category_name_vec_News & Politics,0.04765
+category_name_vec_Music,0.03867
+category_name_vec_People & Blogs,0.02179
+category_name_vec_Science & Technology,0.01828
+category_name_vec_Gaming,0.0167

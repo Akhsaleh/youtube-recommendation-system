@@ -1,0 +1,6 @@
+model,accuracy,f1,auc,high_eng_recall
+GBT_Tuned_CV,0.7637,0.7109,0.7404,0.1706
+GBT,0.7609,0.706,0.7376,0.1591
+LogisticRegression,0.7566,0.6987,0.7072,0.1432
+RandomForest,0.7536,0.6554,0.7045,0.023
+DecisionTree,0.7529,0.6982,0.544,0.1511
